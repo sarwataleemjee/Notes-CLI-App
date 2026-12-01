@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notes-cli-app"
+version = "1.0.0"
+description = "A simple command-line notes app"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.scripts]
+notes-cli = "notes_cli:main"
+
+[tool.setuptools]
+py-modules = ["notes_cli"]
